@@ -1,0 +1,318 @@
+[
+ {
+  "slug": "4888-2",
+  "name": "Coca-Cola",
+  "tile": "#ffffff",
+  "cover": false
+ },
+ {
+  "slug": "4893-2",
+  "name": "Opera Suite Hotel",
+  "tile": "#011434",
+  "cover": false
+ },
+ {
+  "slug": "4886-2",
+  "name": "Ararat",
+  "tile": "#fefefe",
+  "cover": false
+ },
+ {
+  "slug": "4915-2",
+  "name": "JCB",
+  "tile": "#ffffff",
+  "cover": false
+ },
+ {
+  "slug": "4912-3",
+  "name": "Paul",
+  "tile": "#010101",
+  "cover": false
+ },
+ {
+  "slug": "4897-2",
+  "name": "Kilikia",
+  "tile": "#ffffff",
+  "cover": false
+ },
+ {
+  "slug": "4908-2",
+  "name": "Gyumri Beer",
+  "tile": "#fffffe",
+  "cover": false
+ },
+ {
+  "slug": "4937-3",
+  "name": "Hay Cola",
+  "tile": "#ffd302",
+  "cover": false
+ },
+ {
+  "slug": "8703-2",
+  "name": "Marriott",
+  "tile": "#f8faf9",
+  "cover": false
+ },
+ {
+  "slug": "4904-2",
+  "name": "Zigzag",
+  "tile": "#ffffff",
+  "cover": false
+ },
+ {
+  "slug": "4927-4",
+  "name": "Chipsella",
+  "tile": "#000000",
+  "cover": false
+ },
+ {
+  "slug": "4889-2",
+  "name": "Biella",
+  "tile": "#ffffff",
+  "cover": false
+ },
+ {
+  "slug": "4902-2",
+  "name": "Armeconombank",
+  "tile": "#ffffff",
+  "cover": false
+ },
+ {
+  "slug": "4907-3",
+  "name": "Pepsi",
+  "tile": "#ffffff",
+  "cover": false
+ },
+ {
+  "slug": "8699-2",
+  "name": "Coffeeshop Company",
+  "tile": "#ffffff",
+  "cover": false
+ },
+ {
+  "slug": "4905-2",
+  "name": "Royal Tulip",
+  "tile": "#ffffff",
+  "cover": false
+ },
+ {
+  "slug": "4895-2",
+  "name": "Sartex",
+  "tile": "#ffffff",
+  "cover": false
+ },
+ {
+  "slug": "4910-3",
+  "name": "Mayrig",
+  "tile": "#fefefe",
+  "cover": false
+ },
+ {
+  "slug": "4890-2",
+  "name": "Mr. Gyros",
+  "tile": "#ffffff",
+  "cover": false
+ },
+ {
+  "slug": "8702-2",
+  "name": "Nor Zovq",
+  "tile": "#ffffff",
+  "cover": false
+ },
+ {
+  "slug": "4883-2",
+  "name": "Team Telecom Armenia",
+  "tile": "#e4dbd2",
+  "cover": false
+ },
+ {
+  "slug": "4884-2",
+  "name": "Kamar Business Center",
+  "tile": "#ffffff",
+  "cover": true,
+  "mark": false
+ },
+ {
+  "slug": "4891-2",
+  "name": "Atenk",
+  "tile": "#ffffff",
+  "cover": true
+ },
+ {
+  "slug": "4892-2",
+  "name": "Zeytun Sweet",
+  "tile": "#db142b",
+  "cover": false
+ },
+ {
+  "slug": "4894-2",
+  "name": "Santafe",
+  "tile": "#1f3d34",
+  "cover": false
+ },
+ {
+  "slug": "4896-2",
+  "name": "Alex Textile",
+  "tile": "#ffffff",
+  "cover": false
+ },
+ {
+  "slug": "4898-2",
+  "name": "Dvin Music Hall",
+  "tile": "#000000",
+  "cover": false
+ },
+ {
+  "slug": "4899-2",
+  "name": "Tumanyan Shaurma",
+  "tile": "#fefefe",
+  "cover": false
+ },
+ {
+  "slug": "4901-2",
+  "name": "Yeremyan Projects",
+  "tile": "#bfb0ad",
+  "cover": true
+ },
+ {
+  "slug": "4903-3",
+  "name": "Ramada",
+  "tile": "#ffffff",
+  "cover": false
+ },
+ {
+  "slug": "4906-3",
+  "name": "",
+  "tile": "#1f1c4b",
+  "cover": false
+ },
+ {
+  "slug": "4909-2",
+  "name": "Katsin",
+  "tile": "#3e383c",
+  "cover": true,
+  "mark": false
+ },
+ {
+  "slug": "4913-2",
+  "name": "DoubleTree by Hilton",
+  "tile": "#4e96b0",
+  "cover": true
+ },
+ {
+  "slug": "4917-2",
+  "name": "Prof",
+  "tile": "#ffffff",
+  "cover": false
+ },
+ {
+  "slug": "4918-4",
+  "name": "Wildberries",
+  "tile": "#9f01ae",
+  "cover": false
+ },
+ {
+  "slug": "4919-3",
+  "name": "Nor Tun",
+  "tile": "#ffffff",
+  "cover": false
+ },
+ {
+  "slug": "4921-4",
+  "name": "Vesta",
+  "tile": "#ffffff",
+  "cover": false
+ },
+ {
+  "slug": "4922-1",
+  "name": "Burlesque",
+  "tile": "#120f07",
+  "cover": true,
+  "mark": false
+ },
+ {
+  "slug": "4923-2",
+  "name": "AKG",
+  "tile": "#ffffff",
+  "cover": false
+ },
+ {
+  "slug": "4924-4",
+  "name": "MG Group",
+  "tile": "#111312",
+  "cover": false
+ },
+ {
+  "slug": "4926-4",
+  "name": "Bentley Yerevan",
+  "tile": "#ffffff",
+  "cover": false
+ },
+ {
+  "slug": "4929-2",
+  "name": "Onex",
+  "tile": "#ffffff",
+  "cover": false
+ },
+ {
+  "slug": "4930-3",
+  "name": "Ohanyan Brandy Company",
+  "tile": "#fdfeff",
+  "cover": false
+ },
+ {
+  "slug": "4931-3",
+  "name": "Moya Semya",
+  "tile": "#ffffff",
+  "cover": false
+ },
+ {
+  "slug": "4932-3",
+  "name": "Sevani",
+  "tile": "#724e4e",
+  "cover": false
+ },
+ {
+  "slug": "4933-3",
+  "name": "Natali Pharm",
+  "tile": "#ffffff",
+  "cover": false
+ },
+ {
+  "slug": "4934-3",
+  "name": "Lianna Garden Hall",
+  "tile": "#2d4150",
+  "cover": false
+ },
+ {
+  "slug": "4935-3",
+  "name": "Tri Korochki",
+  "tile": "#9e311c",
+  "cover": true,
+  "mark": false
+ },
+ {
+  "slug": "8700-3",
+  "name": "Tsaritsyno",
+  "tile": "#ab0318",
+  "cover": false
+ },
+ {
+  "slug": "8701-2",
+  "name": "Slav Motors",
+  "tile": "#000000",
+  "cover": false
+ },
+ {
+  "slug": "8702b",
+  "name": "Ani Grand Hotel",
+  "tile": "#000000",
+  "cover": false
+ },
+ {
+  "slug": "8703b",
+  "name": "Hotel Regineh",
+  "tile": "#ffffff",
+  "cover": false
+ }
+]

@@ -1,0 +1,143 @@
+{
+  "brand": "Makrutyun",
+  "meta": {
+    "title": "Makrutyun: waste collection and street cleaning",
+    "description": "Waste collection and sanitary cleaning in 67 rural communities and 2 cities in Armenia. Call 033 700 711."
+  },
+  "nav": {
+    "services": "Services",
+    "about": "About us",
+    "works": "Our work",
+    "partners": "Partners",
+    "contact": "Contact",
+    "main": "Main menu",
+    "language": "Language",
+    "open": "Open menu",
+    "close": "Close menu",
+    "skip": "Skip to content",
+    "home": "Home"
+  },
+  "cta": {
+    "call": "Call",
+    "order": "Order",
+    "allServices": "All services",
+    "allWorks": "All work",
+    "allPartners": "All partners"
+  },
+  "hero": {
+    "line1": "Clean yard,",
+    "line2": "clean city.",
+    "text": "Waste collection and street cleaning in your community.",
+    "truck": "Makrutyun garbage truck"
+  },
+  "home": {
+    "services": "What we do",
+    "audience": "Who we work for",
+    "residents": "Residents",
+    "residentsText": "We come on the agreed day. All you do is take the waste out.",
+    "business": "Businesses",
+    "businessText": "From a shop to a building site, we collect at the time that suits you.",
+    "city": "Community and city",
+    "cityText": "We keep to the schedule and show the result: a clean street.",
+    "sweep": "We are cleaning your street today.",
+    "coverage": "We work in 67 villages and 2 cities",
+    "armavir": "Armavir Province",
+    "armavirText": "63 villages and the city of Metsamor",
+    "vayots": "Vayots Dzor Province",
+    "vayotsText": "4 villages and the city of Yeghegnadzor",
+    "businesses": "And for around 400 businesses and organizations.",
+    "works": "Recent work",
+    "video": "Watch the video",
+    "videoTitle": "Cleaning the Yeghegnadzor festival",
+    "prev": "Previous",
+    "next": "Next",
+    "partners": "They trust us",
+    "yerevan": "Yerevan",
+    "covAsk": "Is your village on our route?",
+    "covCall": "Call and we will tell you"
+  },
+  "steps": {
+    "title": "How to order",
+    "s1": "Call us",
+    "t1": "033 700 711",
+    "s2": "Tell us the address",
+    "t2": "and the type of waste",
+    "s3": "We come",
+    "t3": "at the agreed time"
+  },
+  "call": {
+    "title": "Order with one call.",
+    "text": "One call is enough to learn the price, the day and the terms."
+  },
+  "services": {
+    "title": "Services",
+    "text": "Pick a service, or just call and we will help you choose."
+  },
+  "about": {
+    "title": "About us",
+    "text": "We collect waste and clean streets in 67 rural communities and 2 cities.",
+    "team": "The Makrutyun team",
+    "years": "years of experience",
+    "employees": "employees",
+    "jobs": "completed jobs",
+    "valuesTitle": "How we work",
+    "v1": "On time",
+    "v1t": "We come on the day and at the hour we agreed.",
+    "v2": "Clean",
+    "v2t": "When the work is done, nothing is left on the street, not even a trace of us.",
+    "v3": "Clear",
+    "v3t": "One call is enough to learn the price, the day and the terms.",
+    "markTitle": "Our mark is the Armenian letter Մ",
+    "mark1": "Մ is the first letter of our name, and Makrutyun is Armenian for cleanliness. The letter is shaped like a bin, and its right arm is the lid.",
+    "mark2": "The oak leaf is a reminder of what we work for: a clean environment.",
+    "people": "Our team",
+    "p1": "The street cleaning crew",
+    "p2": "Our employees",
+    "p3": "The waste collection crew"
+  },
+  "works": {
+    "title": "Our work",
+    "text": "Streets, yards and parks where our team works every day.",
+    "gallery": "Every day"
+  },
+  "partners": {
+    "title": "Partners",
+    "text": "Around 400 businesses and organizations trust us with their waste.",
+    "unnamed": "Partner logo",
+    "more": "and around 350 more"
+  },
+  "contact": {
+    "title": "Contact",
+    "text": "Calling is the fastest way. You can also write to us.",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "map": "Open in maps",
+    "form": "Write to us",
+    "name": "Name",
+    "phoneField": "Phone number",
+    "emailField": "Email",
+    "optional": "optional",
+    "type": "What needs cleaning",
+    "home": "Residential",
+    "business": "Commercial",
+    "message": "Message",
+    "messageHint": "Address and type of waste",
+    "send": "Send",
+    "errName": "Enter your name.",
+    "errPhone": "Enter the full number.",
+    "errEmail": "Check the email address.",
+    "errMessage": "Tell us the address or your question.",
+    "opened": "The message is ready in your email app, just press Send. If it did not open, call 033 700 711.",
+    "subject": "Request from the website"
+  },
+  "footer": {
+    "company": "Company",
+    "rights": "All rights reserved."
+  },
+  "notFound": {
+    "title": "Nothing here.",
+    "text": "The address is wrong, or the page is gone."
+  },
+  "loading": "Loading"
+}

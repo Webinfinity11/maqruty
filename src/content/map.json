@@ -1,0 +1,40 @@
+{
+  "width": 2358,
+  "height": 2363,
+  "provinces": {
+    "armavir": {
+      "left": 7.718,
+      "top": 41.6,
+      "width": 24.47,
+      "height": 11.68
+    },
+    "vayots": {
+      "left": 51.654,
+      "top": 53.153,
+      "width": 22.816,
+      "height": 20.99
+    }
+  },
+  "places": {
+    "metsamor": [
+      22.072,
+      47.341
+    ],
+    "nalbandyan": [
+      18.182,
+      50.592
+    ],
+    "noravan": [
+      19.445,
+      46.218
+    ],
+    "yeghegnadzor": [
+      59.68,
+      62.625
+    ],
+    "yerevan": [
+      34.355,
+      46.389
+    ]
+  }
+}
