@@ -36,8 +36,8 @@ const unit01 = gsap.utils.clamp(0, 1);
 
 /** Leaves circling the screen. `pull` 0 to 1 draws them into a funnel above the bin and down inside it. */
 function makeWind(canvas: HTMLCanvasElement, sheet: HTMLImageElement, bin: { x: number; top: number; bottom: number; half: number }) {
-  const w = window.innerWidth;
-  const h = window.innerHeight;
+  const w = canvas.clientWidth;
+  const h = canvas.clientHeight;
   const dpr = Math.min(window.devicePixelRatio, 2);
   canvas.width = w * dpr;
   canvas.height = h * dpr;
@@ -118,8 +118,8 @@ export function Intro() {
       el.querySelector('canvas')!.style.display = 'none';
       const box = logo.getBoundingClientRect();
       const unit = box.width / logo.viewBox.baseVal.width;
-      const w = window.innerWidth;
-      const h = window.innerHeight;
+      const w = el.clientWidth; // not innerWidth: that counts the scrollbar and shifts the fill
+      const h = el.clientHeight;
       const cx = (CAVITY.left + CAVITY.right) / 2;
       const cy = (CAVITY.top + CAVITY.bottom) / 2;
       const originX = box.left + (cx - logo.viewBox.baseVal.x) * unit;
